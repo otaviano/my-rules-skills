@@ -48,9 +48,10 @@ No Claude Code:
   Garanta que o `.gitignore` do vault ignora `<projeto>/adr` (**sem barra final**, para casar
   também o symlink). Fonte canônica continua no repo de código; o vault é só leitura.
 
-### 4. Periféricos — teclado, cedilha e mouse (GNOME)
+### 4. Periféricos — teclado, cedilha, mouse, Super+V e Bluetti (GNOME)
 - Delegue à skill [[setup-gnome-workstation]]: layouts US alt-intl + ABNT2, cedilha
-  (`'` + `c` → `ç` em vez de `ć`) e MX Master 3S via Solaar (roda do polegar = volume).
+  (`'` + `c` → `ç` em vez de `ć`), MX Master 3S via Solaar (roda do polegar = volume),
+  histórico do clipboard no Super+V e a bateria da Bluetti na barra do topo.
 - É config de sessão gráfica, não do Claude — mas sem isso não se escreve português direito
   na máquina nova.
 
